@@ -1,0 +1,11 @@
+# Public access verification
+
+Checked 2 December 2026 with anonymous HTTPS and a new Playwright Chromium context. The repository and file index returned content signed out. The bytes of all 17 first-release files matched the local source at commit 995f1c17e23d741d9675d53bca853b4f953de6c5. The seven-page PDF downloaded from Pages and every page rendered. Four local images decoded, the film advanced during playback and seeking reached the calendar. The site opened as the real evidence portal.
+
+Keyboard testing reached the skip link and all five week anchors. A 360-pixel viewport had no horizontal overflow. Axe reported zero automatic violations under WCAG 2 and 2.1 A/AA rules. It marked video captions for manual review. The authorised film contains burned-in captions and has a text scene summary. A full screen-reader review and independent validation of every spoken word were outside these tests.
+
+The public FireHarmonics website loaded its interface. The ATLAS presentation rendered chapter one and a canvas. The Drive folder displayed the named tutor dossier without login. The existing public ATLAS screenshots matched the three supplied files. GitHub file-view pages for three external Markdown documents returned intermittent service errors in Chromium. The release uses their verified commit-pinned raw URLs instead. The two Microsoft lecture shares led to sign-in and were omitted.
+
+Gitleaks scanned the staged release. Photos, worksheet images, representative video frames, source package parts and links were inspected. The released Lab C document contains no embedded attachments or annotations. The technical scripts and unrestricted copies of group material were withheld. No credential was retrieved or tested. Public issue and commit metadata did not establish revocation of the historically reported team key.
+
+The source archive named Week 6 Blog Evidence.zip was reselected by the student. A separate file with the (1) suffix was not located. The private crosswalk retains source hashes and the changes made. Public tests establish access at the time of review.
