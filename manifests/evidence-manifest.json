@@ -105,13 +105,13 @@
       "publication_filename": "week-06/performance/fps-97.png",
       "evidence_type": "png",
       "provenance": "Student-supplied gameplay screenshot",
-      "classification": "APPROVED_AFTER_SANITISATION",
-      "publication_decision": "viewing copy",
-      "public_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-06/performance/fps-97.png",
-      "alternative_url": "",
-      "verification_status": "Publicly accessible",
-      "published_sha256": "955062bdbeee2b2c9810e727b070bd4b76c8528e960b81bf7e5c080e5479dc08",
-      "changes": "Cropped to the printed 97 FPS counter. Player names and game artwork outside the counter were omitted.",
+      "classification": "APPROVED_BY_OWNER",
+      "publication_decision": "full original screenshot",
+      "public_url": "https://blackstarisvalid.github.io/UOE-CRISP-2026-2027-EVIDENCE/week-06/performance/fps-97.png",
+      "alternative_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/main/week-06/performance/fps-97.png",
+      "verification_status": "Original PNG matched uploaded source; GitHub Pages verification pending",
+      "published_sha256": "029591c09a29334dd525a29ce2a26d44953d0bdc10bfa0018d33351147a3fb6a",
+      "changes": "Owner requested full unedited screenshot on 2 December 2026. Different scenes; no controlled comparison.",
       "academic_relevance": "Pumpkin carving and Starblast rendering"
     },
     {
@@ -121,13 +121,13 @@
       "publication_filename": "week-06/performance/fps-144.png",
       "evidence_type": "png",
       "provenance": "Student-supplied gameplay screenshot",
-      "classification": "APPROVED_AFTER_SANITISATION",
-      "publication_decision": "viewing copy",
-      "public_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-06/performance/fps-144.png",
-      "alternative_url": "",
-      "verification_status": "Publicly accessible",
-      "published_sha256": "02f130e1a63401d23b36b9327ce8087d8d46a633d96dfe009d1b87b7a2088171",
-      "changes": "Cropped to the printed 144 FPS counter. Different perspective and scene. No controlled comparison.",
+      "classification": "APPROVED_BY_OWNER",
+      "publication_decision": "full original screenshot",
+      "public_url": "https://blackstarisvalid.github.io/UOE-CRISP-2026-2027-EVIDENCE/week-06/performance/fps-144.png",
+      "alternative_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/main/week-06/performance/fps-144.png",
+      "verification_status": "Original PNG matched uploaded source; GitHub Pages verification pending",
+      "published_sha256": "e580b4ba3d53a40d4ebcdbeec73cf5d2f24339889b3870ce81551894c4019228",
+      "changes": "Owner requested full unedited screenshot on 2 December 2026. Different scenes; no controlled comparison.",
       "academic_relevance": "Pumpkin carving and Starblast rendering"
     },
     {
@@ -453,10 +453,11 @@
   ],
   "evidence_files": {
     "week-06/README.md": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-06/README.md",
-      "status": 200,
-      "bytes": 1539,
-      "sha256": "a01d89e5b2cceef0eb2aff86289f6b3ce83fdd5f8fe39798677b5b557aed9f57"
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/main/week-06/README.md",
+      "status": null,
+      "bytes": 1640,
+      "sha256": "5b700be1a83eb9cb8bcbf97d4d6c23182740c94ee86091285f220daa8ee1fbd8",
+      "verification_status": "Updated with full screenshot captions; Pages verification pending"
     },
     "week-06/halloween/pumpkin.jpg": {
       "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-06/halloween/pumpkin.jpg",
@@ -466,18 +467,20 @@
       "pages_mime": "image/jpeg"
     },
     "week-06/performance/fps-144.png": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-06/performance/fps-144.png",
-      "status": 200,
-      "bytes": 3423,
-      "sha256": "02f130e1a63401d23b36b9327ce8087d8d46a633d96dfe009d1b87b7a2088171",
-      "pages_mime": "image/png"
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/main/week-06/performance/fps-144.png",
+      "status": null,
+      "bytes": 993337,
+      "sha256": "e580b4ba3d53a40d4ebcdbeec73cf5d2f24339889b3870ce81551894c4019228",
+      "pages_mime": "image/png",
+      "verification_status": "Original PNG matched uploaded source; GitHub Pages verification pending"
     },
     "week-06/performance/fps-97.png": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-06/performance/fps-97.png",
-      "status": 200,
-      "bytes": 1049,
-      "sha256": "955062bdbeee2b2c9810e727b070bd4b76c8528e960b81bf7e5c080e5479dc08",
-      "pages_mime": "image/png"
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/main/week-06/performance/fps-97.png",
+      "status": null,
+      "bytes": 448063,
+      "sha256": "029591c09a29334dd525a29ce2a26d44953d0bdc10bfa0018d33351147a3fb6a",
+      "pages_mime": "image/png",
+      "verification_status": "Original PNG matched uploaded source; GitHub Pages verification pending"
     },
     "week-07/README.md": {
       "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-07/README.md",
@@ -546,5 +549,6 @@
     "https://raw.githubusercontent.com/Blackstarisvalid/BLACKSTAR-ATLAS-EVIDENCE/d6e0d63f3c32d18353c3db26e59e147e33ed737c/screenshots/01-global-atlas-globe-2026-11-29.webp": "Global Atlas screenshot",
     "https://raw.githubusercontent.com/Blackstarisvalid/BLACKSTAR-ATLAS-EVIDENCE/d6e0d63f3c32d18353c3db26e59e147e33ed737c/screenshots/02-locate-street-level-2026-11-30.png": "Street-level screenshot",
     "https://raw.githubusercontent.com/Blackstarisvalid/BLACKSTAR-ATLAS-EVIDENCE/d6e0d63f3c32d18353c3db26e59e147e33ed737c/screenshots/03-locate-earth3d-2026-11-30.png": "3D Earth screenshot"
-  }
+  },
+  "fps_revision_note": "2 December 2026: owner-authorised replacement of two cropped views with the byte-identical full supplied PNGs. Historical evidence_commit and other original release records retained. Current FPS URLs are stable; public deployment needs a new check."
 }

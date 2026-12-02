@@ -11,3 +11,7 @@ Gitleaks scanned the staged release. Photos, worksheet images, representative vi
 The source archive named Week 6 Blog Evidence.zip was reselected by the student. A separate file with the (1) suffix was not located. The private crosswalk retains source hashes and the changes made. Public tests establish access at the time of review.
 
 The two Week 7 PNGs contain ChatGPT/OpenAI provenance metadata identifying algorithmically generated media dated 30 November. The raw public endpoints also avoid intermittent GitHub file-view HTTP 503 errors during final verification.
+
+## FPS evidence revision — 2 December 2026
+
+The owner supplied and authorised both complete gameplay captures. The new original PNG bytes were matched against their source hashes and Git blob IDs before publication. The earlier public access verification above relates to the original cropped release; it does not establish accessibility of the new deployment. Scene differences still prevent a controlled performance claim.

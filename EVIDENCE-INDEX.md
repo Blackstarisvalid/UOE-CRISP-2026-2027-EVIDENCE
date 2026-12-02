@@ -6,9 +6,9 @@ A close-up of a carved pumpkin and two frame-rate readings from different Starbl
 
 - [Carved pumpkin with cross-shaped eyes and a jagged mouth](week-06/halloween/pumpkin.jpg)
 
-- [First screenshot cropped to the 97 FPS counter](week-06/performance/fps-97.png)
+- [Original Starblast client: full gameplay screenshot showing 97 FPS](week-06/performance/fps-97.png)
 
-- [Second screenshot cropped to the 144 FPS counter](week-06/performance/fps-144.png)
+- [TRIGGER client: full gameplay screenshot showing 144 FPS](week-06/performance/fps-144.png)
 
 ## [week-07: Auditing an intentionally difficult interface](week-07/README.md)
 
