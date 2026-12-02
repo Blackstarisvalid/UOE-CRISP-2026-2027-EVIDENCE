@@ -395,11 +395,11 @@
       "provenance": "Retrospective AI-assisted synthetic exercise",
       "classification": "APPROVED_AFTER_SANITISATION",
       "publication_decision": "viewing copy",
-      "public_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-09/retrospective-practice/lab-c.pdf",
+      "public_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/main/week-09/retrospective-practice/lab-c.pdf",
       "alternative_url": "",
-      "verification_status": "Publicly accessible",
-      "published_sha256": "06f39ae665f199bbed3c55e333133d6049850ea3e4350531dc98cd4860689db2",
-      "changes": "Added provenance cover. Retained six report pages, removed embedded content credentials, source metadata and annotations. Underlying CSVs and verifier unavailable.",
+      "verification_status": "Revised file; public deployment verification pending",
+      "published_sha256": "4243b19397fe51e5fc8a44c6bc013b8cbe028c191de91938173ec39a41e93006",
+      "changes": "Revised seven-page reading copy; student account of data preparation and cleaning, AI-assisted report and review provenance retained; internal agent labels removed. CSVs and verifier not independently verified.",
       "academic_relevance": "Exploring data retrospectively"
     },
     {
