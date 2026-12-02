@@ -1,5 +1,5 @@
 {
-  "evidence_commit": "995f1c17e23d741d9675d53bca853b4f953de6c5",
+  "evidence_commit": "47e9622ea4f59e815053aa52b00d7fc0d678aab3",
   "counting_scope": "27 archive members plus one separately discovered course handout. Extracted duplicates and an identical standalone report counted once. External project files stay in their owning repositories.",
   "sources": [
     {
@@ -264,14 +264,14 @@
       "original_filename": "handwritten_captcha_security_notes_table.png",
       "publication_filename": "",
       "evidence_type": "png",
-      "provenance": "Possible reconstructed or AI-assisted worksheet",
-      "classification": "UNVERIFIED_PROVENANCE",
+      "provenance": "AI-generated reconstruction (embedded ChatGPT/OpenAI provenance)",
+      "classification": "APPROVED_AFTER_SANITISATION",
       "publication_decision": "withheld",
       "public_url": "",
-      "alternative_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-07/README.md",
+      "alternative_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-07/README.md",
       "verification_status": "Original withheld; public alternative verified",
       "published_sha256": "",
-      "changes": "Edited text summary of consent wording and image-upload friction. Original workshop provenance unconfirmed.",
+      "changes": "Edited text summary of consent wording and image-upload friction. Embedded metadata identifies AI generation.",
       "academic_relevance": "Auditing an intentionally difficult interface"
     },
     {
@@ -284,7 +284,7 @@
       "classification": "APPROVED_AFTER_SANITISATION",
       "publication_decision": "withheld",
       "public_url": "",
-      "alternative_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-07/README.md",
+      "alternative_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-07/README.md",
       "verification_status": "Original withheld; public alternative verified",
       "published_sha256": "",
       "changes": "Two public slide links retained. The third points to an institutional sign-in. Source document and tracking parameters omitted from the publication copy.",
@@ -296,14 +296,14 @@
       "original_filename": "wrinkled_design_audit_log_sheet.png",
       "publication_filename": "",
       "evidence_type": "png",
-      "provenance": "Possible reconstructed or AI-assisted worksheet",
-      "classification": "UNVERIFIED_PROVENANCE",
+      "provenance": "AI-generated reconstruction (embedded ChatGPT/OpenAI provenance)",
+      "classification": "APPROVED_AFTER_SANITISATION",
       "publication_decision": "withheld",
       "public_url": "",
-      "alternative_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-07/README.md",
+      "alternative_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-07/README.md",
       "verification_status": "Original withheld; public alternative verified",
       "published_sha256": "",
-      "changes": "Text summary preserves underlining and spelling observations. Some worksheet text is unintelligible. Original production history unconfirmed.",
+      "changes": "Text summary preserves underlining and spelling observations. Some worksheet text is unintelligible. Embedded metadata identifies AI generation.",
       "academic_relevance": "Auditing an intentionally difficult interface"
     },
     {
@@ -453,73 +453,73 @@
   ],
   "evidence_files": {
     "week-06/README.md": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-06/README.md",
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-06/README.md",
       "status": 200,
       "bytes": 1539,
       "sha256": "a01d89e5b2cceef0eb2aff86289f6b3ce83fdd5f8fe39798677b5b557aed9f57"
     },
     "week-06/halloween/pumpkin.jpg": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-06/halloween/pumpkin.jpg",
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-06/halloween/pumpkin.jpg",
       "status": 200,
       "bytes": 60529,
       "sha256": "08fe71593979a9091d432495f49442afcc8703bccd2290848deb68b8be3d9a50",
       "pages_mime": "image/jpeg"
     },
     "week-06/performance/fps-144.png": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-06/performance/fps-144.png",
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-06/performance/fps-144.png",
       "status": 200,
       "bytes": 3423,
       "sha256": "02f130e1a63401d23b36b9327ce8087d8d46a633d96dfe009d1b87b7a2088171",
       "pages_mime": "image/png"
     },
     "week-06/performance/fps-97.png": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-06/performance/fps-97.png",
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-06/performance/fps-97.png",
       "status": 200,
       "bytes": 1049,
       "sha256": "955062bdbeee2b2c9810e727b070bd4b76c8528e960b81bf7e5c080e5479dc08",
       "pages_mime": "image/png"
     },
     "week-07/README.md": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-07/README.md",
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-07/README.md",
       "status": 200,
-      "bytes": 1137,
-      "sha256": "f9500429c8266e246c8c6ce6718dae5d3a7a1c570ddc2e9a1d834b1fe9632049"
+      "bytes": 1232,
+      "sha256": "457817c3c3651da14853268cab7cefeabe458559c919af24de0a950f35a41d5c"
     },
     "week-08/README.md": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-08/README.md",
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-08/README.md",
       "status": 200,
       "bytes": 1312,
       "sha256": "62958f525b6b88b30c28e9c940bf1e007efb7e76e47a7e7f9b430bbea36c438a"
     },
     "week-08/video/calendar.jpg": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-08/video/calendar.jpg",
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-08/video/calendar.jpg",
       "status": 200,
       "bytes": 43570,
       "sha256": "f473abcb8c3d162b81f3a7e2ab5090d42f1710756ec5d3e9e1127b9500209580",
       "pages_mime": "image/jpeg"
     },
     "week-08/video/fireharmonics.mp4": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-08/video/fireharmonics.mp4",
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-08/video/fireharmonics.mp4",
       "status": 200,
       "bytes": 4868270,
       "sha256": "60b7c94648ac192b49bb1a78397498cd064571d193cf00e29ac3de1c31e601e1",
       "pages_mime": "video/mp4"
     },
     "week-09/README.md": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-09/README.md",
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-09/README.md",
       "status": 200,
       "bytes": 1351,
       "sha256": "f92c9069b974568cdf1752bce319864cef46bca2da53f5298cd51cfe42e6d0e3"
     },
     "week-09/retrospective-practice/lab-c.pdf": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/week-09/retrospective-practice/lab-c.pdf",
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-09/retrospective-practice/lab-c.pdf",
       "status": 200,
       "bytes": 79586,
       "sha256": "06f39ae665f199bbed3c55e333133d6049850ea3e4350531dc98cd4860689db2",
       "pages_mime": "application/pdf"
     },
     "weeks-10-11/README.md": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/995f1c17e23d741d9675d53bca853b4f953de6c5/weeks-10-11/README.md",
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/weeks-10-11/README.md",
       "status": 200,
       "bytes": 2376,
       "sha256": "5549437d5c348ec491cd3e28648b640703b986ce3a338658a74eec93cde13abe"

@@ -9,3 +9,5 @@ The public FireHarmonics website loaded its interface. The ATLAS presentation re
 Gitleaks scanned the staged release. Photos, worksheet images, representative video frames, source package parts and links were inspected. The released Lab C document contains no embedded attachments or annotations. The technical scripts and unrestricted copies of group material were withheld. No credential was retrieved or tested. Public issue and commit metadata did not establish revocation of the historically reported team key.
 
 The source archive named Week 6 Blog Evidence.zip was reselected by the student. A separate file with the (1) suffix was not located. The private crosswalk retains source hashes and the changes made. Public tests establish access at the time of review.
+
+The two Week 7 PNGs contain ChatGPT/OpenAI provenance metadata identifying algorithmically generated media dated 30 November. The raw public endpoints also avoid intermittent GitHub file-view HTTP 503 errors during final verification.
