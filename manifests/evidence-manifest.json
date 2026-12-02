@@ -396,10 +396,10 @@
       "classification": "APPROVED_AFTER_SANITISATION",
       "publication_decision": "viewing copy",
       "public_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/main/week-09/retrospective-practice/lab-c.pdf",
-      "alternative_url": "",
-      "verification_status": "Revised file; public deployment verification pending",
-      "published_sha256": "4243b19397fe51e5fc8a44c6bc013b8cbe028c191de91938173ec39a41e93006",
-      "changes": "Revised seven-page reading copy; student account of data preparation and cleaning, AI-assisted report and review provenance retained; internal agent labels removed. CSVs and verifier not independently verified.",
+      "alternative_url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/5f2aee672a55fb6eb6b8d5295a302005cb9f98f0/week-09/retrospective-practice/lab-c.pdf",
+      "verification_status": "Metadata-only update; public deployment verification pending",
+      "published_sha256": "aba3f80545f8c8a42adc11c66fd83329f3d00e9cdb85725e0384d4f135491365",
+      "changes": "Revised seven-page reading copy; student account of data preparation and cleaning, AI-assisted report and review provenance retained; internal agent labels removed. CSVs and verifier not independently verified. Metadata-only title revision. All seven original pages and existing AI-assistance disclosures are unchanged. The original credential-bearing PDF is preserved at the pinned alternative URL. The incremental metadata revision is not independently signed or credential-validated.",
       "academic_relevance": "Exploring data retrospectively"
     },
     {
@@ -515,11 +515,13 @@
       "sha256": "f92c9069b974568cdf1752bce319864cef46bca2da53f5298cd51cfe42e6d0e3"
     },
     "week-09/retrospective-practice/lab-c.pdf": {
-      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/week-09/retrospective-practice/lab-c.pdf",
-      "status": 200,
-      "bytes": 79586,
-      "sha256": "06f39ae665f199bbed3c55e333133d6049850ea3e4350531dc98cd4860689db2",
-      "pages_mime": "application/pdf"
+      "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/main/week-09/retrospective-practice/lab-c.pdf",
+      "status": null,
+      "bytes": 895829,
+      "sha256": "aba3f80545f8c8a42adc11c66fd83329f3d00e9cdb85725e0384d4f135491365",
+      "pages_mime": "application/pdf",
+      "verification_status": "Metadata-only update; public deployment verification pending",
+      "original_signed_version": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/5f2aee672a55fb6eb6b8d5295a302005cb9f98f0/week-09/retrospective-practice/lab-c.pdf"
     },
     "weeks-10-11/README.md": {
       "url": "https://raw.githubusercontent.com/Blackstarisvalid/UOE-CRISP-2026-2027-EVIDENCE/47e9622ea4f59e815053aa52b00d7fc0d678aab3/weeks-10-11/README.md",

@@ -15,3 +15,7 @@ The two Week 7 PNGs contain ChatGPT/OpenAI provenance metadata identifying algor
 ## FPS evidence revision — 2 December 2026
 
 The owner supplied and authorised both complete gameplay captures. The new original PNG bytes were matched against their source hashes and Git blob IDs before publication. The earlier public access verification above relates to the original cropped release; it does not establish accessibility of the new deployment. Scene differences still prevent a controlled performance claim.
+
+## Week 9 title metadata revision — 2 December 2026
+
+Metadata-only title revision. All seven original pages and existing AI-assistance disclosures are unchanged. The original credential-bearing PDF is preserved at the pinned alternative URL. The incremental metadata revision is not independently signed or credential-validated. The prior PDF bytes remain the exact prefix of the revised file, and no page objects were rewritten. The title metadata alone was appended through a PDF incremental update. Page rendering and the new deployment have not yet been independently verified.
