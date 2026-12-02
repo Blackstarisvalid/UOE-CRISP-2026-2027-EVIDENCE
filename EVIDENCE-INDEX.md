@@ -12,7 +12,7 @@ A close-up of a carved pumpkin and two frame-rate readings from different Starbl
 
 ## [week-07: Auditing an intentionally difficult interface](week-07/README.md)
 
-Two worksheet images describe ambiguous controls, compulsory uploads and inconsistent link cues. Their production history is uncertain.
+Two worksheet images describe ambiguous controls, compulsory uploads and inconsistent link cues. Both PNGs contain content credentials identifying AI generation.
 
 ## [week-08: FireHarmonics team demonstration](week-08/README.md)
 

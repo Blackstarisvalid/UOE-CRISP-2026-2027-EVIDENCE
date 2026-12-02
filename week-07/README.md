@@ -1,10 +1,10 @@
 # Auditing an intentionally difficult interface
 
-Two worksheet images describe ambiguous controls, compulsory uploads and inconsistent link cues. Their production history is uncertain.
+Two worksheet images describe ambiguous controls, compulsory uploads and inconsistent link cues. Both PNGs contain content credentials identifying AI generation.
 
 The supplied design-audit image lists misplaced underlines and spelling errors. A reader who uses underlining to recognise a link may select the wrong words. Aligning the underline with its target makes that cue useful again. The other worksheet raises confusing negative consent wording, password visibility and a compulsory image upload. Clear action labels and an optional upload would reduce ambiguity.
 
-These are AI-assisted editorial summaries of supplied worksheet images. The handwriting and paper appearance do not establish their origin. Treat the images as possible reconstructions. The student reports completing User Inyerface in 5 minutes 40 seconds. The archive contains no timer capture.
+These are AI-assisted editorial summaries of supplied worksheet images. Both source PNGs contain C2PA metadata naming ChatGPT and OpenAI, dated 30 November 2026, with the digital source type trainedAlgorithmicMedia. They are AI-generated reconstructions. The student reports completing User Inyerface in 5 minutes 40 seconds. The archive contains no timer capture.
 
 ## External sources
 

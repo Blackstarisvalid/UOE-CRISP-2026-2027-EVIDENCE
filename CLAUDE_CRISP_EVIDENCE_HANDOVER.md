@@ -6,7 +6,7 @@ After the carving description, use the [owner-authorised pumpkin close-up](https
 
 ## Week 7 — Accessibility
 
-After discussing confusing consent wording or misplaced underlines, cite the [worksheet summary](https://blackstarisvalid.github.io/UOE-CRISP-2026-2027-EVIDENCE/#week-07) and the [User Inyerface exercise](https://userinyerface.com/). The images may be reconstructions. Attribute 5 minutes 40 seconds to the student. No timer capture was supplied.
+After discussing confusing consent wording or misplaced underlines, cite the [worksheet summary](https://blackstarisvalid.github.io/UOE-CRISP-2026-2027-EVIDENCE/#week-07) and the [User Inyerface exercise](https://userinyerface.com/). Both images carry ChatGPT/OpenAI content credentials identifying AI generation on 30 November. Attribute 5 minutes 40 seconds to the student. No timer capture was supplied.
 
 ## Week 8 — FireHarmonics
 
